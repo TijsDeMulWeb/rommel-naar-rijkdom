@@ -1,0 +1,35 @@
+﻿<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ROMMEL NAAR RIJKDOM</title>
+<link rel="icon" href="assets/toy0.webp">
+<link rel="stylesheet" href="style.css?v=20261215-3">
+<script defer src="common.js?v=20261215-3"></script><script defer src="skills.js?v=20261215-3"></script><script defer src="game.js?v=20261215-4"></script>
+<script defer src="effects.js?v=20261215-3"></script><script defer src="progress.js?v=20261215-3"></script><script defer src="motion.js?v=20261215-3"></script><script defer src="cabinet.js?v=20261215-3"></script><script defer src="menus.js?v=20261215-3"></script><link rel="stylesheet" href="table.css?v=20261215-3"><link rel="stylesheet" href="round.css?v=20261215-3"><link rel="stylesheet" href="cabinet.css?v=20261215-3"></head>
+<body>
+<main>
+<button id="energy" aria-label="Pauze"><div><i id="bar"></i></div>Stamina <b id="stamina"></b></button>
+<header>
+<h1>ROMMEL<span><small>NAAR</small> RIJKDOM</span></h1>
+<section class="hud panel">
+<button class="day" id="dayClock" aria-label="Pauze en instellingen"><strong id="day"></strong><span><b id="time"></b></span></button>
+<div class="money"><img src="assets/i0.webp" alt="Saldo"><strong id="cash"></strong></div>
+<div class="rent"><div><span id="billLabel">Huur</span> <b id="rent"></b></div><div class="track"><div id="fill"></div></div><small id="need"></small></div>
+</section>
+<div class="controls"><button id="sound" class="round"></button><button id="pause" class="round" aria-label="Instellingen"><img src="assets/pause.svg" alt=""></button></div>
+</header>
+<div id="banner" aria-live="polite"></div>
+<section id="board" aria-label="Klop het opwindspeelgoed open"></section>
+
+<nav>
+<button id="ledger">Rekeningen<small id="due"></small></button>
+<button class="orange" id="tools"><img id="tool" alt="">Hamers</button>
+<button class="green" id="begin"><span id="beginText"></span></button>
+<button class="purple" id="skills"><img src="assets/i2.webp" alt="">Skill tree</button>
+<button class="red" id="collection"><img src="assets/a4.webp" alt="">Collectie</button>
+</nav>
+<div id="reticle" aria-hidden="true" hidden></div></main>
+<dialog class="panel"><div id="modal"></div></dialog>
+</body></html>
